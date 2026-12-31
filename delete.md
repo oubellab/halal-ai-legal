@@ -1,49 +1,25 @@
 # Account Deletion — Halal AI
 
-*Last updated: May 31, 2026*
+*Last updated: December 31, 2026*
 
-## How to Delete Your Account
+The current version of Halal AI has **no account**. To erase your scan history, open **Settings**, then **Clear history**.
 
-You can delete your Halal AI account and all associated data directly from the app or by contacting us.
+## If you used an earlier test version with an account
 
-### Option 1: In-App Deletion
+If you are still signed in, open **Settings**, then **Delete my account**. You can also write to the address on the [support page](https://oubellab.github.io/halal-ai-legal/support), from the email address linked to the account, with the subject "Account deletion". We answer within 30 days.
 
-1. Open **Halal AI**
-2. Go to **Settings** (gear icon on the home screen)
-3. Scroll to the bottom and tap **"Delete account"**
-4. Confirm the deletion
-
-Your account and all data will be permanently deleted immediately.
-
-### Option 2: Email Request
-
-Send a deletion request to **support@halalai.app** with the subject line **"Account Deletion Request"**.
-
-Include the email address associated with your account. We will process your request within **30 days**.
+We delete your sign-in account and the data linked to it: subscription status, usage quota and AI analysis records. Error reports are kept to improve results, but your account ID is removed from them.
 
 ---
 
-## What Data Is Deleted
+# Suppression de compte — Halal AI
 
-When you delete your account, the following data is permanently removed:
+*Dernière mise à jour : 31 décembre 2026*
 
-- Your Firebase authentication account
-- Your scan history
-- Your subscription status and usage quota
-- Any reports you submitted
-- Your local preferences (language, API key if set)
+La version actuelle de Halal AI n'a **pas de compte**. Pour effacer votre historique, ouvrez les **Paramètres**, puis **Vider l'historique**.
 
----
+## Si vous avez utilisé une ancienne version de test avec un compte
 
-## Subscription Cancellation
+Si vous êtes encore connecté, ouvrez les **Paramètres**, puis **Supprimer mon compte**. Vous pouvez aussi écrire à l'adresse indiquée sur la [page d'assistance](https://oubellab.github.io/halal-ai-legal/support), depuis l'adresse liée au compte, avec l'objet « Suppression de compte ». Nous répondons sous 30 jours.
 
-Deleting your account does **not** automatically cancel an active subscription. Before deleting your account:
-
-- **iOS**: Cancel via [App Store Subscriptions](https://apps.apple.com/account/subscriptions)
-- **Android**: Cancel via [Google Play Subscriptions](https://play.google.com/store/account/subscriptions)
-
----
-
-## Contact
-
-Questions? Email us at **support@halalai.app**
+Nous supprimons votre compte de connexion et les données liées : statut d'abonnement, quota et analyses IA. Les signalements d'erreur sont conservés pour améliorer les résultats, mais votre identifiant en est retiré.
